@@ -8,3 +8,6 @@
 - [7주차 - 도커 컴포즈(Docker Compose)](./week07/)
 - [9주차 - 쿠버네티스(Kubernetes)](./week09/)
 - [10주차 - 쿠버네티스 배포,서비스(Kubernetes Deploy&Service)](./week10/)
+- [11주차 - 쿠버네티스 환경 설정, 무중단 상태 점검](./week11)
+- [12주차 - Github Actions 기반 CI 자동화](./week12)
+- [13주차 - ArgoCD 기반 GitOps 및 모니터링](./week13)
